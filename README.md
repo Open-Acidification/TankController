@@ -3,7 +3,7 @@
 [![testing status](https://github.com/Open-Acidification/TankController/workflows/Arduino%20CI/badge.svg)](https://github.com/Open-Acidification/TankController/actions)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Open-Acidification/TankController/blob/master/CONTRIBUTING.md)
 <!-- ALL-CONTRIBUTORS-BADGE:START - Do not remove or modify this section -->
-[![All Contributors](https://img.shields.io/badge/all_contributors-20-orange.svg?style=flat-square)](#contributors-)
+[![All Contributors](https://img.shields.io/badge/all_contributors-21-orange.svg?style=flat-square)](#contributors-)
 <!-- ALL-CONTRIBUTORS-BADGE:END -->
 
 # Tank Controller Library
@@ -92,6 +92,7 @@ Thanks goes to these wonderful people ([emoji key](https://allcontributors.org/d
     <tr>
       <td align="center" valign="top" width="16.66%"><a href="https://github.com/pianistrevor"><img src="https://avatars.githubusercontent.com/u/31118933?v=4?s=100" width="100px;" alt="Trevor Natiuk"/><br /><sub><b>Trevor Natiuk</b></sub></a><br /><a href="https://github.com/Open-Acidification/TankController/issues?q=author%3Apianistrevor" title="Bug reports">🐛</a> <a href="https://github.com/Open-Acidification/TankController/commits?author=pianistrevor" title="Tests">⚠️</a> <a href="https://github.com/Open-Acidification/TankController/commits?author=pianistrevor" title="Code">💻</a></td>
       <td align="center" valign="top" width="16.66%"><a href="https://github.com/Suocesky"><img src="https://avatars.githubusercontent.com/u/73154821?v=4?s=100" width="100px;" alt="Suocesky"/><br /><sub><b>Suocesky</b></sub></a><br /><a href="https://github.com/Open-Acidification/TankController/commits?author=Suocesky" title="Code">💻</a></td>
+      <td align="center" valign="top" width="16.66%"><a href="https://github.com/anna-st-40"><img src="https://avatars.githubusercontent.com/u/134335292?v=4?s=100" width="100px;" alt="Anna Stefaniv Oickle"/><br /><sub><b>Anna Stefaniv Oickle</b></sub></a><br /><a href="https://github.com/Open-Acidification/TankController/commits?author=anna-st-40" title="Code">💻</a></td>
     </tr>
   </tbody>
 </table>

@@ -202,6 +202,15 @@
       "contributions": [
         "code"
       ]
+    },
+    {
+      "login": "anna-st-40",
+      "name": "Anna Stefaniv Oickle",
+      "avatar_url": "https://avatars.githubusercontent.com/u/134335292?v=4",
+      "profile": "https://github.com/anna-st-40",
+      "contributions": [
+        "code"
+      ]
     }
   ],
   "projectName": "TankController",

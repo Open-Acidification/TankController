@@ -74,13 +74,6 @@ struct conditional<false, T, F> {
 
 #if HAVE_STDCXX_CMATH || defined(_GLIBCXX_CMATH)
 #include <cmath>
-//  substitute for std::sqrtf function, patch for issue #13
-#undef sqrtf
-namespace std {
-inline float sqrtf(float n) {
-  return __builtin_sqrtf(n);
-}
-};  // namespace std
 #else
 #include <math.h>
 //  substitute for std::sqrt functions if not in your tool chain

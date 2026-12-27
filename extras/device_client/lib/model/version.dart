@@ -1,1 +1,1 @@
-const String gitVersion = 'v26.5.1';
+const String gitVersion = 'v26.5.1         ';
